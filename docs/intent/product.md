@@ -1,5 +1,4 @@
-@'
-# Intent: borrow and return CDTI library books without missing due dates
+﻿# Intent: borrow and return CDTI library books without missing due dates
 Author: PatinyaNarathong and Houngsakoun, for the customer proxy (library staff and students who use the library). Status: draft.
 
 ## Problem
@@ -24,4 +23,3 @@ It uses only the student ID.
 How long is a reserved book held for the student after it is returned?
 How many days before the due date should the reminder come?
 How many times can a student renew a book?
-'@ | Set-Content -Path docs\intent\product.md -Encoding utf8
