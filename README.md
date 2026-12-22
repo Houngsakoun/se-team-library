@@ -41,14 +41,14 @@ Velocity: Iteration 0 ยังไม่มี velocity เริ่มวัด
 
 ## สมาชิกและหน้าที่
 
-- Houngsakoun: ใช้ Claude ช่วยอธิบายงาน ให้ค่าตั้ง Cucumber ใน pom.xml และให้โครงประโยคของ renew_loan.feature โดย Houngsakoun เติมเนื้อหาและแก้เอง
-- Patinya : ใช้ Claude ช่วยตรวจ SMART เสนอลำดับ ร่าง README และร่างตารางความเสี่ยง โดย Patinya ตรวจก่อนใช้
+- Houngsakoun: เก็บความต้องการ เตรียม story และเขียนโค้ดกับ feature
+- PatinyaNarathong: ตรวจและจัดลำดับ story, README, Lo-Fi, ตารางความเสี่ยง และ review PR
 
 ## การใช้ AI
 
-ใช้ Claude ช่วยร่าง story (ดู docs/ai/) โดย Houngsakoun ตรวจแก้
-Houngsakoun ใช้ Claude ช่วยอธิบายงาน
-Patinya ใช้ Claude ช่วยตรวจ SMART เสนอลำดับ และร่าง README โดย Patinya ตรวจก่อนใช้
+- ใช้ Claude ช่วยร่าง story (ดู docs/ai/) โดย Houngsakoun ตรวจแก้
+- Houngsakoun ใช้ Claude ช่วยอธิบายงาน ให้ค่าตั้ง Cucumber ใน pom.xml และให้โครงประโยคของ renew_loan.feature โดย Houngsakoun เติมเนื้อหาและแก้เอง
+- Patinya ใช้ Claude ช่วยตรวจ SMART เสนอลำดับ ร่าง README และร่างตารางความเสี่ยง โดย Patinya ตรวจก่อนใช้
 
 ## อ้างอิง
 
