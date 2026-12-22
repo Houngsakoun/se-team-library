@@ -40,7 +40,7 @@ Velocity: Iteration 0 ยังไม่มี velocity เริ่มวัด
 ต้องใช้ JDK 25 แล้วรัน `./mvnw -B verify` (Windows: `mvnw.cmd -B verify`)
 
 ## สมาชิกและหน้าที่
-- ใช้ Claude ช่วยร่าง story (ดู docs/ai/) โดย Houngsakoun ตรวจแก้
+
 - Houngsakoun: ใช้ Claude ช่วยอธิบายงาน ให้ค่าตั้ง Cucumber ใน pom.xml และให้โครงประโยคของ renew_loan.feature โดย Houngsakoun เติมเนื้อหาและแก้เอง
 - Patinya : ใช้ Claude ช่วยตรวจ SMART เสนอลำดับ ร่าง README และร่างตารางความเสี่ยง โดย Patinya ตรวจก่อนใช้
 
