@@ -41,8 +41,8 @@ Velocity: Iteration 0 ยังไม่มี velocity เริ่มวัด
 
 ## สมาชิกและหน้าที่
 
-- Houngsakoun: เก็บความต้องการ เตรียม story และเขียนโค้ดกับ feature
-- PatinyaNarathong: ตรวจและจัดลำดับ story, README, Lo-Fi, ตารางความเสี่ยง และ review PR
+- Houngsakoun: ใช้ Claude ช่วยอธิบายงาน ให้ค่าตั้ง Cucumber ใน pom.xml และให้โครงประโยคของ renew_loan.feature โดย Houngsakoun เติมเนื้อหาและแก้เอง
+- Patinya : ใช้ Claude ช่วยตรวจ SMART เสนอลำดับ ร่าง README และร่างตารางความเสี่ยง โดย Patinya ตรวจก่อนใช้
 
 ## การใช้ AI
 
